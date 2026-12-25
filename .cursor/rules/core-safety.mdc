@@ -1,0 +1,15 @@
+---
+description: Core safety rules for AI coding agents in this repository
+alwaysApply: true
+---
+
+# Core safety
+
+- Do not hardcode secrets, tokens, private keys, or passwords.
+- Do not edit `.env*`, lockfiles, `AGENTS.md`, `CLAUDE.md`, or `.github/workflows/*` unless the user explicitly requests that edit.
+- Do not add `DROP TABLE`, `DROP COLUMN`, `TRUNCATE`, or `DELETE FROM` without `WHERE` unless the task is a reviewed destructive migration.
+- Do not add `it.skip`, `test.skip`, `describe.skip`, `xit(`, `xdescribe(`, `@pytest.mark.skip`, or `@unittest.skip` to make CI pass.
+- Do not add file-wide `eslint-disable`, `@ts-nocheck`, `@ts-ignore`, `# noqa`, or `# type: ignore` suppressions.
+- Do not place real customer PII in source or fixtures. Use `example.com` placeholders.
+- Keep authentication checks on new privileged routes.
+- Run existing tests for the touched area and report failures honestly.
