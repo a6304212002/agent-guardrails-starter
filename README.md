@@ -102,3 +102,10 @@ Contact the seller through the Gumroad product page or your Gumroad receipt.
 ## License
 
 MIT. See `LICENSE`.
+
+## Related Field Guides & Companion Kits
+
+- [Release Gate & Rollback Kit (free starter)](https://github.com/a6304212002/release-gate-starter)
+- [OpenAPI breaking-change CI gate: field guide](https://github.com/a6304212002/dev-incident-tools/blob/main/guides/05-openapi-breaking-change-ci-gate.md)
+- [All field guides](https://github.com/a6304212002/dev-incident-tools/tree/main/guides)
+- [Developer Safety Pair (companion kit bundle)](https://grokbotuser62.gumroad.com/l/developer-safety-pair?utm_source=github&utm_medium=readme&utm_campaign=agent_guardrails_starter)
